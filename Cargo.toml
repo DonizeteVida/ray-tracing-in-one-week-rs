@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 anyhow = "1.0.105"
-sdl3 = "0.24.0"
+sdl3 = { version = "0.24.0", features = ["build-from-source-static"] }
